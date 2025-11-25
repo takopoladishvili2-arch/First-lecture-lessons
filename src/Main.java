@@ -78,6 +78,8 @@ public class Main {
 
         System.out.println("haha :)");
 
+        String lol = "დამატებულია ფუშის შემდეგ ";
+        System.out.println(lol);
     }
 
 }
