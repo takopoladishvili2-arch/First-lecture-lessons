@@ -80,6 +80,10 @@ public class Main {
 
         String lol = "დამატებულია ფუშის შემდეგ ";
         System.out.println(lol);
+
+        char c1 = 'B';
+        char c2 = 'A';
+        System.out.println( (double)c1 / c2);
     }
 
 }
